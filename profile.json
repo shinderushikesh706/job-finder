@@ -1,54 +1,39 @@
 {
-  "name": "Sandeep Miriyala",
-  "email": "vanisandeep@gmail.com",
-  "experience_years": 14,
-  "summary": "Technical Lead with 14+ years in .NET Core, ASP.NET Web API, SQL Server and BFSI. Hands-on agentic AI: Python, FastAPI, LangChain agents and prompt templates, LangGraph, RAG. Built an AI Audit History agent for a compliance platform at TCS and trains engineers as an internal Generative AI trainer. Targets: Technical Lead, Senior Developer, GenAI / AI Engineer roles in Hyderabad, Bangalore or remote.",
+  "name": "Rushikesh Shinde",
+  "email": "rshinde.careers@gmail.com",
+  "mobile": "+91 9503022866",
+  "experience_years": 8,
+  "summary": "Senior Python/AI Engineer with 8+ years experience building scalable backend systems and AI/ML solutions. Expertise in Python, FastAPI, LangChain, LangGraph, RAG, and agentic AI architectures. Targeting Canada/Netherlands roles with visa sponsorship and immediate work rights for spouse. Portfolio: rushikeshshinde.co.in",
   "searches": [
-    "site:linkedin.com/jobs .NET Core Technical Lead Hyderabad",
-    "site:linkedin.com/posts #hiring .NET Core lead Hyderabad",
-    "site:naukri.com .NET technical lead Hyderabad 12 years",
-    "site:linkedin.com/posts #hiring GenAI LangChain engineer India",
-    "site:foundit.in .NET lead developer Hyderabad",
-    "site:linkedin.com/posts \"we are hiring\" C# Azure Bangalore",
-    "site:indeed.com .NET lead developer Hyderabad",
-    "site:linkedin.com/posts #immediatejoiners .NET developer Hyderabad",
-    "site:linkedin.com/jobs Generative AI engineer LangChain Bangalore",
-    "site:linkedin.com/posts HR hiring \"share your resume\" .NET Core senior",
-    "site:naukri.com senior .NET developer GenAI Bangalore",
-    "site:linkedin.com/posts #hiringnow agentic AI LangGraph",
-    "site:shine.com .NET technical lead Hyderabad",
-    "site:linkedin.com/posts #jobopening dotnet lead BFSI",
-    "site:timesjobs.com .NET Core lead Hyderabad",
-    "site:linkedin.com/posts #hiring \"Technical Lead\" \".NET\" India",
-    "site:instahyre.com .NET architect Hyderabad",
-    "site:linkedin.com/posts recruiter hiring \"AI engineer\" Python FastAPI Hyderabad",
-    "site:glassdoor.co.in senior .NET developer Hyderabad",
-    "site:linkedin.com/posts #dotnetjobs Hyderabad",
-    "site:hirist.tech .NET Core lead",
-    "site:linkedin.com/posts #genaijobs OR #aijobs India hiring",
-    "site:iimjobs.com OR site:cutshort.io .NET lead GenAI",
-    "bank GCC careers .NET Core lead GenAI Hyderabad",
-    "site:wellfound.com remote .NET OR GenAI engineer India",
-    "site:turing.com/jobs remote .NET developer",
-    "site:uplers.com remote .NET lead developer",
-    "site:arc.dev remote senior .NET OR AI engineer",
-    "site:weworkremotely.com remote .NET OR LLM developer",
-    "site:himalayas.app remote .NET developer India",
-    "site:remoteok.com remote .NET OR LangChain"
+    "site:linkedin.com/jobs Python developer Canada sponsorship",
+    "site:linkedin.com/jobs AI engineer Netherlands visa sponsorship",
+    "site:indeed.com Python developer Canada sponsorship",
+    "site:naukri.com Python developer Canada visa sponsorship",
+    "site:linkedin.com/jobs Senior Python Engineer Canada",
+    "site:linkedin.com/jobs AI/ML engineer Netherlands",
+    "site:wellfound.com remote Python AI Canada",
+    "site:turing.com/jobs remote Python Canada sponsorship",
+    "site:arc.dev remote Python AI engineer Canada",
+    "site:weworkremotely.com Python developer Canada",
+    "site:himalayas.app Python developer Canada sponsorship",
+    "site:remoteok.com Python developer Netherlands sponsorship"
   ],
-  "searches_per_run": 2,
-  "alert_feeds": [],
+  "searches_per_run": 5,
   "core_skills": [
-    ".net",
-    "c#",
-    "asp.net",
-    "web api",
-    "sql server",
-    "entity framework",
     "python",
     "fastapi",
-    "microservices",
-    "azure"
+    "api development",
+    "sql",
+    "database design",
+    "system architecture",
+    "object-oriented design",
+    "algorithms",
+    "data structures",
+    "debugging",
+    "testing",
+    "deployment",
+    "docker",
+    "cloud platforms"
   ],
   "ai_skills": [
     "langchain",
@@ -57,230 +42,95 @@
     "llm",
     "generative ai",
     "genai",
-    "gen ai",
-    "agentic",
-    "openai",
+    "agentic ai",
     "prompt engineering",
-    "vector"
+    "vector databases",
+    "openai",
+    "anthropic claude"
   ],
   "good_titles": [
-    "lead",
-    "senior",
-    "architect",
-    "principal",
+    "python engineer",
+    "senior python developer",
     "ai engineer",
-    "genai",
-    "generative ai",
-    "manager"
+    "senior ai engineer",
+    "machine learning engineer",
+    "backend engineer",
+    "software engineer",
+    " senior developer"
   ],
   "good_locations": [
-    "hyderabad",
-    "bangalore",
-    "bengaluru",
-    "remote",
-    "india"
-  ],
-  "domain_bonus": [
-    "bank",
-    "bfsi",
-    "fintech",
-    "financial",
-    "insurance",
-    "compliance"
+    "canada",
+    "netherlands",
+    "montreal",
+    "toronto",
+    "vancouver",
+    "amsterdam",
+    "rotterdam"
   ],
   "exclude": [
     "fresher",
     "internship",
     "trainee",
-    "sales executive",
-    "telecaller",
-    "data entry",
     "0-1 years",
-    "0-2 years"
+    "0-2 years",
+    "sales",
+    "telecaller",
+    "data entry"
   ],
-  "max_post_age_days": 10,
-  "keep_days": 10,
-  "dashboard_min_score": 40,
+  "max_post_age_days": 7,
+  "keep_days": 14,
+  "dashboard_min_score": 50,
   "require_skill_match": true,
-  "max_ai_scores_per_run": 30,
-  "max_cover_letters_per_run": 8,
-  "min_score_for_cover_letter": 60,
+  "max_ai_scores_per_run": 20,
+  "max_cover_letters_per_run": 5,
+  "min_score_for_cover_letter": 70,
   "news": {
     "enabled": true,
     "topic": "AI",
     "keep_days": 7,
-    "max_items": 400,
+    "max_items": 200,
     "ai_briefing": true,
     "countries": [
       {
-        "name": "India",
-        "edition": "IN",
-        "matches": [
-          "india",
-          "indian",
-          "bengaluru",
-          "bangalore",
-          "hyderabad",
-          "meity"
-        ]
-      },
-      {
-        "name": "United States",
-        "edition": "US",
-        "matches": [
-          "us",
-          "u.s.",
-          "usa",
-          "american",
-          "united states",
-          "white house",
-          "silicon valley"
-        ]
-      },
-      {
-        "name": "United Kingdom",
-        "edition": "GB",
-        "matches": [
-          "uk",
-          "u.k.",
-          "britain",
-          "british",
-          "london"
-        ]
-      },
-      {
-        "name": "European Union",
-        "edition": "US",
-        "matches": [
-          "eu",
-          "europe",
-          "european"
-        ]
-      },
-      {
-        "name": "China",
-        "edition": "US",
-        "matches": [
-          "china",
-          "chinese",
-          "beijing"
-        ]
-      },
-      {
-        "name": "Japan",
-        "edition": "US",
-        "matches": [
-          "japan",
-          "japanese",
-          "tokyo"
-        ]
-      },
-      {
-        "name": "Singapore",
-        "edition": "SG",
-        "matches": [
-          "singapore"
-        ]
-      },
-      {
-        "name": "UAE",
-        "edition": "US",
-        "matches": [
-          "uae",
-          "dubai",
-          "abu dhabi",
-          "emirates"
-        ]
-      },
-      {
         "name": "Canada",
         "edition": "CA",
-        "matches": [
-          "canada",
-          "canadian"
-        ]
+        "matches": ["canada", "canadian", "montreal", "toronto", "vancouver"]
       },
       {
-        "name": "Australia",
-        "edition": "AU",
-        "matches": [
-          "australia",
-          "australian"
-        ]
+        "name": "Netherlands",
+        "edition": "NL",
+        "matches": ["netherlands", "dutch", "amsterdam", "rotterdam"]
+      },
+      {
+        "name": "India",
+        "edition": "IN",
+        "matches": ["india", "indian", "bengaluru", "bangalore", "hyderabad"]
       }
     ],
     "companies": [
       {
         "name": "OpenAI",
-        "matches": [
-          "openai",
-          "chatgpt",
-          "sam altman"
-        ]
+        "matches": ["openai", "chatgpt", "sam altman"]
       },
       {
         "name": "Google",
-        "matches": [
-          "google",
-          "gemini",
-          "deepmind",
-          "alphabet"
-        ]
+        "matches": ["google", "gemini", "deepmind", "alphabet"]
       },
       {
         "name": "Microsoft",
-        "matches": [
-          "microsoft",
-          "copilot",
-          "azure"
-        ]
-      },
-      {
-        "name": "Anthropic",
-        "matches": [
-          "anthropic",
-          "claude"
-        ]
-      },
-      {
-        "name": "Meta",
-        "matches": [
-          "meta",
-          "llama",
-          "zuckerberg"
-        ]
+        "matches": ["microsoft", "copilot", "azure"]
       },
       {
         "name": "NVIDIA",
-        "matches": [
-          "nvidia"
-        ]
+        "matches": ["nvidia"]
       },
       {
         "name": "Amazon",
-        "matches": [
-          "amazon",
-          "aws"
-        ]
+        "matches": ["amazon", "aws"]
       },
       {
         "name": "Apple",
-        "matches": [
-          "apple"
-        ]
-      },
-      {
-        "name": "TCS",
-        "matches": [
-          "tcs",
-          "tata consultancy"
-        ]
-      },
-      {
-        "name": "Infosys",
-        "matches": [
-          "infosys"
-        ]
+        "matches": ["apple"]
       }
     ]
   }
