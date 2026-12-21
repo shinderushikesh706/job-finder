@@ -8,7 +8,7 @@
 > - It runs only on **my personal** GitHub account, personal API keys and personal devices.
 > - It is **not** affiliated with or endorsed by any employer, and it is not part of any work deliverable.
 
-> © 2026 Sandeep Miriyala. Licensed under [Creative Commons Attribution-NonCommercial 4.0 International](LICENSE). Commercial use requires separate permission.
+> © 2026 Rushikesh Shinde. Licensed under [Creative Commons Attribution-NonCommercial 4.0 International](LICENSE). Commercial use requires separate permission.
 
 Four times a day (around 10 AM, 1 PM, 4 PM and 8 PM IST) a GitHub Action runs a **Rust** agent that:
 
@@ -41,7 +41,7 @@ See [Project Purpose, License, and Use](docs/project-purpose-and-use.md) for add
 2. **Repo secret:** Settings → Secrets and variables → Actions → New repository secret → Name `GROQ_API_KEY`.
 3. **Pages:** Settings → Pages → Source: **GitHub Actions**. The repo must be **Public**.
 4. **First run:** Actions → **Job Agent** → Run workflow (first run ~3–5 min while Rust compiles; later runs are faster thanks to caching).
-5. Open `https://sandeep-miriyala.github.io/job-finder/` → **Install app** (Android/desktop) or Share → Add to Home Screen (iPhone).
+5. Open `https://rushikesh706.github.io/job-finder/` → **Install app** (Android/desktop) or Share → Add to Home Screen (iPhone).
 
 ## Project structure
 
@@ -53,7 +53,7 @@ See [Project Purpose, License, and Use](docs/project-purpose-and-use.md) for add
 | `.github/workflows/fork-report.yml` | Daily email listing who forked or starred the repo (needs `GMAIL_USER` and `GMAIL_APP_PASSWORD` secrets) |
 | `agent/src/news.rs` | AI news: Google News RSS by country and company, tagging, AI briefing |
 | `site/index.html` | Dashboard: Jobs (tracker, charts, cover letters) and AI News |
-| `site/resume/Sandeep_Miriyala_Resume.pdf` | The resume attached to applications (public, **no phone number**) |
+| `site/resume/Rushikesh_Shinde_Resume.pdf` | The resume attached to applications (public, **no phone number**) |
 | `site/sw.js`, `site/manifest.webmanifest`, `site/icons/` | PWA (install + offline) |
 | `.github/workflows/job-agent.yml` | Hourly check → runs the agent once per time slot, then deploys |
 | `.github/workflows/quality.yml` | Formatting, tests, Clippy and dependency security audit |
@@ -131,10 +131,10 @@ On your phone, the button opens the GitHub app or github.com. Both have the Run 
 
 ## Resume attachment
 Open a job's **Cover letter**, then **Email with resume**:
-- **Phone, tablet and Windows:** your share sheet opens. Pick Gmail or Outlook, and the email opens with the letter and `Sandeep_Miriyala_Resume.pdf` attached. The recruiter email is copied, so paste it in **To**.
+- **Phone, tablet and Windows:** your share sheet opens. Pick Gmail or Outlook, and the email opens with the letter and `Rushikesh_Shinde_Resume.pdf` attached. The recruiter email is copied, so paste it in **To**.
 - **Other computers:** the resume downloads and your email app opens with the letter. Attach the downloaded file.
 
-The **📎 Resume** button at the top downloads it any time. To update it, replace `site/resume/Sandeep_Miriyala_Resume.pdf` with a file of the same name and push. This file is public (anyone with the link can download it), so it has no phone number.
+The **📎 Resume** button at the top downloads it any time. To update it, replace `site/resume/Rushikesh_Shinde_Resume.pdf` with a file of the same name and push. This file is public (anyone with the link can download it), so it has no phone number.
 
 ## AI News
 Switch to **AI News** at the top (or open `…/job-finder/#news`). Every run:
@@ -162,7 +162,7 @@ Jobs you've tracked stay in the Applied / Interview / Offer tabs even after they
 - The agent sends the profile summary and job details to Groq for scoring. Cover-letter requests also include the candidate name and contact details configured in `profile.json`. Keep `GROQ_API_KEY` in GitHub Actions secrets, never in the profile.
 - Leave `phone` out of `profile.json` (the default). Cover letters then end with your name and email only. Each run also removes any phone number found in saved cover letters.
 - Add your phone number by hand when you send an application.
-- `site/resume/Sandeep_Miriyala_Resume.pdf` is public. Keep it free of your phone number and home address.
+- `site/resume/Rushikesh_Shinde_Resume.pdf` is public. Keep it free of your phone number and home address.
 - AI News stores only headlines, source names and links. Google News links open the original article.
 
 ## Good to know
@@ -177,4 +177,4 @@ Jobs you've tracked stay in the Applied / Interview / Offer tabs even after they
 Icons: YuktAI brand mark.
 
 ---
-© 2026 Sandeep Miriyala · [CC BY-NC 4.0](LICENSE)
+© 2026 Rushikesh Shinde · [CC BY-NC 4.0](LICENSE)
