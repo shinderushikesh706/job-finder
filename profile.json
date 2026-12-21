@@ -67,6 +67,7 @@
     "amsterdam",
     "rotterdam"
   ],
+  "domain_bonus": [],
   "exclude": [
     "fresher",
     "internship",
